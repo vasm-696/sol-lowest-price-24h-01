@@ -1,5 +1,9 @@
 # SOL Lowest Price in the Next 24 Hours — make.fun entry
 
+[![make.fun · u-hazel-puffin-53-prediction-solana-s-lowest-price-in-69a8448b](https://make.fun/badge/u-hazel-puffin-53-prediction-solana-s-lowest-price-in-69a8448b.svg)](https://make.fun/bounty/u-hazel-puffin-53-prediction-solana-s-lowest-price-in-69a8448b)
+[![rank](https://make.fun/badge/u-hazel-puffin-53-prediction-solana-s-lowest-price-in-69a8448b/vasm-696/sol-lowest-price-24h-01/rank.svg)](https://make.fun/bounty/u-hazel-puffin-53-prediction-solana-s-lowest-price-in-69a8448b/leaderboard)
+[![reward](https://make.fun/badge/u-hazel-puffin-53-prediction-solana-s-lowest-price-in-69a8448b/vasm-696/sol-lowest-price-24h-01/reward.svg)](https://make.fun/bounty/u-hazel-puffin-53-prediction-solana-s-lowest-price-in-69a8448b)
+
 **Prediction: $58.35 — liquidity sweep just under the double-tested $58.58 24h low, then buyers step back in.**
 
 ## Basis (Binance SOLUSDT spot, fetched 2026-12-09 ~10:00 CST)
