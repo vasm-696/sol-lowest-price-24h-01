@@ -22,10 +22,15 @@ prediction is baked in here; nothing is fetched at run time.
 import os
 
 # The entry: one line, one exact price, one concrete reason.
-PREDICTION = (
-    "$58.35: liquidity sweep just under the double-tested "
+# Keep the price and the reason as separate named constants so each
+# can be reviewed (and, in a future entry, updated) on its own, then
+# assemble the single prediction line from them.
+PREDICTED_LOW = "$58.35"
+REASON = (
+    "liquidity sweep just under the double-tested "
     "$58.58 24h low, then buyers step back in."
 )
+PREDICTION = f"{PREDICTED_LOW}: {REASON}"
 
 OUTPUT_PATH = "/output/entry.txt"
 
